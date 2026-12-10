@@ -1,0 +1,35 @@
+name: Generate Mrs. Willow narration
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Maximum new clips (0 = all remaining)'
+        required: true
+        default: '20'
+permissions:
+  contents: write
+concurrency:
+  group: willow-narration
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate audio
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CLIP_LIMIT: ${{ inputs.limit }}
+        run: python3 generate_willow.py --limit "$CLIP_LIMIT"
+      - name: Save recordings
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          find . -maxdepth 1 -name 'willow-*.mp3' -exec git add -- {} +
+          if [ -f willow-manifest.json ]; then git add willow-manifest.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate Mrs. Willow narration'
+            git push
+          fi
