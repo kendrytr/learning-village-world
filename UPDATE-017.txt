@@ -1,0 +1,5 @@
+V0.1.7 — Orchard to cottage
+Upload every file from this archive to the repository root. Do not delete existing workflow or audio files.
+Open ?v=0.1.7&adventure=1 then choose Child to preview the complete activity without changing learner progress. Normal Child entry still follows week one. Day 4's field activity now uses this sequence. Existing learners who completed week one can try the new activity through normal entry, too.
+New speech prompts are in willow-prompts.json; actual audio requires a working narration workflow. The device voice is the fallback. Bookman Light is requested via CSS, but where not installed, Georgia is used. No font files included.
+Other week-one activities and economy are unchanged. Artwork is layered with simplified water and cooking effects. This is a playable prototype, not a full simulation.
