@@ -1,4 +1,7 @@
-# The Learning Village · World prototype 0.1
+# The Learning Village · World prototype v0.1.8
+
+See UPDATE-018.txt for installation, new features and test notes. This update preserves the original five guided kindergarten days and adds a persistent satchel, interior cottage, customizable treasure shelf, crafting, woodland collecting, and a daily kindness interaction.
+
 
 A separate, early browser-game prototype. Upload the contents of this folder to a new GitHub repository named `learning-village-world`; enable Pages from the main branch root. Do not overwrite the existing learning-village repository.
 

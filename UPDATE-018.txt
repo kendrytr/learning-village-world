@@ -1,0 +1,7 @@
+V0.1.8 - A village of your own
+
+Install: Extract the ZIP and upload its contents to the existing learning-village-world repository root, replacing matching files. Keep the existing .github workflow and any generated willow audio/manifest already on GitHub. The four original jingle files are retained. Open the site with ?v=0.1.8.
+
+Try Child > Explore > Inside my cottage. Tap the shelf, work table, and letter. Explore the woodland, collect leaves, return home and craft a leaf picture. Tap the shelf to display or remove keepsakes. Visit the orchard, pick four apples, and complete applesauce to earn a recipe and a bowl of applesauce. Share applesauce with the neighbor through Mrs. Willow's letter. Satchel and shelf persist on the device. Guided week-one lessons remain available via Explore > Continue learning.
+
+Existing save key is unchanged; new inventory starts empty. Old harvests and old eggs are not retroactively added. New narration lines are included as text; run the existing workflow to generate clips if desired. Browser speech is the fallback. New art overlays use the existing painted kitchen and small SVG illustrations; woodland and crafting use simple selection interactions, not full world animation. No new weeks, multiple profiles, or cloud sync. Preview orchard does not affect saved progress. JS syntax and pure state logic verified; full browser interaction verification was blocked by browser navigation policy in this environment.
