@@ -3,5 +3,3 @@
 .av-spoon{transform:rotate(167deg);transform-origin:50% 55%}.av-transition.show{opacity:.45}.av-food{transform:scaleY(.84)}.av-potinside{background:radial-gradient(ellipse,#443326,#473626);transform:scaleY(.77)}.av-treefruit{filter:drop-shadow(0 1px 1px #30241666)}
 
 .av-top{pointer-events:none}.av-top button{pointer-events:auto}
-.av-basket-front{z-index:5;pointer-events:none}.av-pile{z-index:4;overflow:visible}.av-returnfruit{width:20%;height:87%;min-height:0;overflow:visible;filter:drop-shadow(0 1px 1px #3f291d66)}.av-check{z-index:6;min-height:36px}.av-sauce-result{z-index:4;border-radius:50%;overflow:hidden;transform:scaleY(.72);pointer-events:none}.av-sauce-result img{object-fit:cover}.av-stage.orchard{bottom:64px;width:min(100%,calc((100dvh - 64px)*.5625));max-height:calc(100dvh - 64px)}@media(orientation:landscape){.av-stage.orchard{bottom:48px;width:min(100%,calc((100dvh - 48px)*.5625));max-height:calc(100dvh - 48px)}}
-.av-basket-front img{object-fit:fill}
