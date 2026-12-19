@@ -107,3 +107,17 @@ This is a corrective Day One update, not a new chapter. It preserves the 1995 ma
 | Prior progress could break | Progress uses the same saved keys. A migration marks the expanded task complete for players who already finished the old six-item unpack or three-shape train; completed dinner and Dad tasks remain complete. Reset Day One in parent settings to experience all revised tasks. |
 
 **QA:** JavaScript syntax and full simulated DOM playthrough passed: 3 scenic shots followed by 5 dialogue shots, 12 unpack choices with wrong-choice handling, closed trunk, 6 shape matches, 9 produce pickups and sorting, 12 box labels, 6 grocery items, 25 individual table settings, personalized meal selection, evening states, story, dresser pajamas, bedtime and save. Tested independent mixed-family opening selection and mixed-family dinner fallback, intro auto-play/pause/skip/replay, no duplicate recommended navigation, no speech portrait duplicate, no meal navigation overlay. Tested generated art crops visually. Real browser rendering, audio playback, animation timing/position, and mobile touch are still unverified because no actual Chromium browser binary is installed in the build environment. No GitHub deployment attempted.
+
+## v0.9 • Day One playtest revision
+
+The drive uses an original harp, strings and woodwind theme. A quieter piano and harp theme plays around the manor. The music setting controls both. The car dialogue uses “away from all the hustle and bustle.”
+
+Rooms fill the browser viewport in either orientation. Swipe to explore or use the edge arrows. The camera centers on a relevant doorway, person or item when entering. Exit through the open bedroom door. The room map remains available. The player can linger with the dog, watch the train for as long as desired, stay outside after harvesting and choose when to sit down to supper. Some destinations still use picture cues within the scene.
+
+Mom welcomes the child into the bedroom. The trunk holds twelve items, with four visible at a time. The tray disappears on completion. Activity instructions are spoken once per opening, with chimes for correct responses. The train travels along the six joined sections the child matched. Grandma continues the conversation in the garden. Orchard fruit has been made smaller and less uniform. The nine items alternate in a preset order, with a short animation into each basket. The kitchen uses milk, cheese, butter, oats, flour and tea with a fridge and pantry.
+
+The dining table begins bare. The player counts five plates, three forks, four knives, two cups and one napkin. Mom provides the other ten items. Dinner uses family collection artwork with the selected speaker. Independent mixed selections use the tabletop close-up and selected portraits. No real-time generation of exact seated family likenesses. Dialogues show the saved speaker portrait, including Mom at bedtime. Grandma invites the child to recall how Hazel helped, select a picture, and consider how friends can help each other.
+
+Old completed activities stay completed. Unfinished v0.8 train and groceries start over because the task content has changed. Parent reset clears Day One progress while retaining the profile. No Day Two changes.
+
+Automated simulated DOM checks covered Day One, interrupted tasks, replay and mixed-family handling. Live touch sizing, pan behavior, music and speech balance, and motion need device testing.
