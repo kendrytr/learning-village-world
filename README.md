@@ -1,14 +1,7 @@
-# The Manor v0.8 — Day One polish
+# The Manor v0.9
 
-Extract the ZIP. Replace the root **index.html** in your existing GitHub Pages repository. It contains all game artwork and logic and requires no external media files.
+Upload index.html to the root of the-manor on main to update the standard game address. All media is embedded.
 
-Open the parent setup, choose **Replay opening** to see the new scenic introduction without affecting progress. To play all the updated Day One activities, choose **Restart Day One**, then Save & enter as child. Existing appearance choices remain.
+For a separate preview, upload the same file under the name manor09.html, then visit https://kendrytr.github.io/the-manor/manor09.html after publication. Both paths share saved progress in the same browser. A private tab provides a separate playthrough.
 
-- Three quiet cinematic landscape shots with original background music before the dialogue.
-- Picture-led navigation, spoken directions and gentle correct-answer chime.
-- Twelve unpacking items, six train shapes, twelve box labels, and five sets of five table items.
-- Family-collection dinner art and separate night illustrations; expanded storybook and improved bed routine.
-
-Opening music and correct-answer chime can be turned off in parent settings. Narration uses the device's available voices. The opening and meal are illustrated scenes rather than animated films. Real mobile browser/audio/animation testing is still required.
-
-See MASTER_GAME_DESIGN.md for the detailed playtest correction register and migration behavior.
+Turn on music in parent settings. Swipe the room or use the edge arrows to look around. The question mark reveals interactive areas. Use the room map to explore. Restart Day One resets progress and keeps the family profile.
